@@ -10,6 +10,13 @@ Gom toàn bộ nội dung về Subagent đã làm và đã bàn trong phiên "Su
 - **Tự cải tiến:** việc lặp 2–3 lần → đề xuất đóng gói thành Skill hoặc Subagent.
 - **Lưu ý:** agent không tự học ngầm giữa các phiên, chỉ nhớ những gì đã ghi vào sổ. Việc khó hoàn tác (xoá, gửi tin, đăng bài, chi tiền) luôn hỏi trước.
 
+## 1b. Học từ Cẩm nang Phong Menly (Công xưởng Subagent)
+- Mỗi Agent chỉ một năng lực, kế thừa luật chung, báo cáo về Agent Tổng (Cole), không tự mở rộng quyền.
+- Việc nào cũng bắt đầu từ đầu ra và chỉ "xong" khi qua quality gate.
+- Quyền chia 2 nhóm: tự làm (nháp, file mới, sửa lỗi hoàn tác được) và phải dừng hỏi (đăng, gửi, chi tiền, mật khẩu/OTP, xoá, chia sẻ).
+- Mã nhân viên A01–A99; sau mỗi lần tạo/sửa subagent thì sao lưu vào `CLAUDE_BACKUP` trên Drive.
+- Chi tiết áp dụng cho Chị Tư: xem `so-tay-hoc-viec-chi-tu.md` mục 2–3.
+
 ## 2. Subagent đã tạo
 | Tên | File | Việc |
 |---|---|---|
