@@ -20,7 +20,7 @@ Gom toàn bộ nội dung về Subagent đã làm và đã bàn trong phiên "Su
 ## 2. Subagent đã tạo
 | Tên | File | Việc |
 |---|---|---|
-| 🌷 Chị Tư Viết Bài | `chi-tu-viet-bai.md` | Viết content tiếng Việt, kịch bản, caption, hashtag; tự thêm cụm cuối bài theo brand |
+| 🌷 A30 Chị Tư Viết Bài | `chi-tu-viet-bai.md` | Viết content tiếng Việt, kịch bản, caption, hashtag; tự thêm cụm cuối bài theo brand |
 | Sổ tay của Chị Tư | `so-tay-hoc-viec-chi-tu.md` | Nguyên tắc vận hành + giọng văn, chỗ JC sửa, quy trình lặp lại |
 
 ## 3. Đội hiện có (Skill của JC) đối chiếu 7 mảng Uyên Linh

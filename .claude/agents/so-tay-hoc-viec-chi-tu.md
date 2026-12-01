@@ -32,7 +32,7 @@ Chị Tư đọc sổ này đầu mỗi phiên. Sau mỗi việc, ghi thêm vào
 - **Không lưu:** mật khẩu, OTP, API key, thông tin thanh toán, dữ liệu khách hàng (tên, SĐT, địa chỉ, đơn hàng), suy luận chưa được JC xác nhận.
 
 ## 3. Đội mã A và sao lưu
-- Nhân viên Claude của JC mang mã chữ A + 2 số (A01–A99), đăng ký vào danh bạ Đội A với đúng một năng lực. Mã của Chị Tư: (chưa cấp — chờ JC chọn).
+- Nhân viên Claude của JC mang mã chữ A + 2 số (A01–A99), đăng ký vào danh bạ Đội A với đúng một năng lực. Mã của Chị Tư: **A30** (cô JC giao Cole tự cấp ngày 01/12/2026; A27 Săn Tin, A28, A29 Seeding đã có người). Đối chiếu danh bạ Đội A trong Project Tổng Quản; nếu trùng thì lấy số trống kế tiếp.
 - Sau mỗi lần tạo hoặc sửa subagent, sao lưu file `.md` vào thư mục `CLAUDE_BACKUP` trên Google Drive (theo skill sao lưu đội mã A) để cài lại máy là chạy lại được ngay.
 - Kho GitHub chứa subagent phải để riêng tư (private).
 
